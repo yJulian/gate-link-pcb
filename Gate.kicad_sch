@@ -2193,6 +2193,12 @@
 		(color 0 0 0 0)
 		(uuid "abf91838-7772-4c34-8ef3-5ffcf42c23df")
 	)
+	(junction
+		(at 36.83 22.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c2172670-977a-4305-b84d-ffa2b5483d6f")
+	)
 	(no_connect
 		(at 251.46 71.12)
 		(uuid "069d2111-cb55-4ee4-8787-ef8efa3d0ec0")
@@ -2397,7 +2403,7 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 153.67) (xy 31.75 153.67)
+			(xy 30.48 151.13) (xy 31.75 151.13)
 		)
 		(stroke
 			(width 0)
@@ -2507,7 +2513,7 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 147.32) (xy 30.48 153.67)
+			(xy 30.48 147.32) (xy 30.48 151.13)
 		)
 		(stroke
 			(width 0)
@@ -2617,7 +2623,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 21.59) (xy 36.83 34.29)
+			(xy 36.83 21.59) (xy 36.83 22.86)
 		)
 		(stroke
 			(width 0)
@@ -2644,6 +2650,16 @@
 			(type default)
 		)
 		(uuid "edafa97a-a842-4732-b62b-c91a494a20d9")
+	)
+	(wire
+		(pts
+			(xy 36.83 22.86) (xy 36.83 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5ab45a3-094d-4ec7-99ea-fd2a55dffeb3")
 	)
 	(wire
 		(pts
@@ -2696,7 +2712,7 @@
 		(uuid "ffe1a405-b7e5-4c19-906f-648e073dcf26")
 	)
 	(label "SCL"
-		(at 31.75 153.67 0)
+		(at 31.75 151.13 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3347,6 +3363,85 @@
 			(project "Gate"
 				(path "/a390f3a8-43b9-47f1-8053-61ba67c7f728"
 					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 36.83 22.86 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "486fd2a6-4329-44dd-878e-91874520b7da")
+		(property "Reference" "#FLG04"
+			(at 34.925 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 33.02 22.8599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 36.83 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 36.83 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 36.83 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "94316f84-d7ed-48be-bdf5-71357e122f27")
+		)
+		(instances
+			(project "Gate"
+				(path "/a390f3a8-43b9-47f1-8053-61ba67c7f728"
+					(reference "#FLG04")
 					(unit 1)
 				)
 			)
